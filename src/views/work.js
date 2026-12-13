@@ -8,7 +8,7 @@ const TIMELINE = [
   {
     year: '2026',
     lead: 'Current role: Software Engineering Manager at WHOOP.',
-    what: 'Left PAR Technology and started in November, working on the sleep and cardio products.',
+    what: 'Left PAR Technology and started in November, working on the Sleep team.',
   },
   {
     year: '2026',
